@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Flip 7 Zähler",
+  "short_name": "Flip 7",
+  "description": "Punktezähler für Flip 7 mit bis zu 18 Spielern",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06454f",
+  "theme_color": "#06454f",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
